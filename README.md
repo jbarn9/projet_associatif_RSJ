@@ -6,7 +6,7 @@
 
 <div align="center">
   
-#  $\textsf{\color{blue}{shared gardens occitanie}}$
+#  $\textsf{\color{blue}{shared gardens Occitanie}}$
 
 <br>
 
